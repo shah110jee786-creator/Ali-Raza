@@ -1,0 +1,2281 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>ALI RAZA ❤️ ZONI — Besties Forever — ہمیشہ کی دوستی</title>
+
+    <!-- Urdu Fonts -->
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap"
+          rel="stylesheet">
+
+
+    <style>
+
+        /* =================================
+           BASIC SETTINGS
+        ================================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            min-height: 100vh;
+
+            background:
+                radial-gradient(
+                    circle at top,
+                    #2b071b 0%,
+                    #120510 35%,
+                    #07030a 75%,
+                    #000000 100%
+                );
+
+            color: #fff0f7;
+
+            font-family:
+                "Noto Naskh Arabic",
+                "Noto Nastaliq Urdu",
+                serif;
+
+            overflow-x: hidden;
+        }
+
+
+        /* =================================
+           LOVELY COLORS
+        ================================= */
+
+        :root {
+            --pink: #ff4f81;
+            --light-pink: #ffd6e5;
+            --dark-pink: #a51f50;
+
+            --red: #ff3d6e;
+            --dark-red: #250815;
+
+            --black: #07030a;
+
+            --glass:
+                rgba(255, 120, 170, 0.08);
+        }
+
+
+        /* =================================
+           DREAMY BACKGROUND
+        ================================= */
+
+        body::before {
+            content: "";
+
+            position: fixed;
+
+            inset: -20%;
+
+            background:
+                radial-gradient(
+                    circle at 20% 20%,
+                    rgba(255, 62, 128, .16),
+                    transparent 28%
+                ),
+
+                radial-gradient(
+                    circle at 80% 30%,
+                    rgba(255, 170, 205, .12),
+                    transparent 25%
+                ),
+
+                radial-gradient(
+                    circle at 50% 85%,
+                    rgba(160, 35, 110, .15),
+                    transparent 30%
+                );
+
+            animation:
+                dreamyGlow 9s ease-in-out infinite alternate;
+
+            pointer-events: none;
+
+            z-index: 0;
+        }
+
+
+        @keyframes dreamyGlow {
+
+            from {
+                transform:
+                    scale(1)
+                    rotate(0deg);
+
+                opacity: .75;
+            }
+
+            to {
+                transform:
+                    scale(1.12)
+                    rotate(2deg);
+
+                opacity: 1;
+            }
+        }
+
+
+        /* =================================
+           ANIMATED BACKGROUND HEARTS
+        ================================= */
+
+        .heart {
+            position: fixed;
+
+            color:
+                rgba(255, 91, 145, 0.22);
+
+            font-size: 22px;
+
+            pointer-events: none;
+
+            animation:
+                floatHeart 8s linear infinite;
+
+            z-index: 0;
+        }
+
+
+        @keyframes floatHeart {
+
+            0% {
+                transform:
+                    translateY(100vh)
+                    rotate(0deg);
+
+                opacity: 0;
+            }
+
+            20% {
+                opacity: 1;
+            }
+
+            100% {
+                transform:
+                    translateY(-120vh)
+                    rotate(360deg);
+
+                opacity: 0;
+            }
+        }
+
+
+        /* =================================
+           MAIN CONTAINER
+        ================================= */
+
+        .container {
+            width: min(1100px, 92%);
+
+            margin: auto;
+
+            position: relative;
+
+            z-index: 2;
+        }
+
+
+        /* =================================
+           HEADER
+        ================================= */
+
+        header {
+            text-align: center;
+
+            padding:
+                70px 15px 35px;
+        }
+
+
+        .crown {
+            font-size: 48px;
+
+            filter:
+                drop-shadow(
+                    0 0 15px
+                    rgba(255, 105, 155, .55)
+                );
+        }
+
+
+        .main-title {
+            margin-top: 10px;
+
+            font-family:
+                "Noto Nastaliq Urdu",
+                serif;
+
+            font-size:
+                clamp(40px, 8vw, 75px);
+
+            color:
+                var(--light-pink);
+
+            text-shadow:
+                0 0 8px
+                rgba(255, 79, 129, .4),
+
+                0 0 30px
+                rgba(255, 79, 129, .25);
+        }
+
+
+        .subtitle {
+            color: #e7b6c8;
+
+            font-size: 20px;
+
+            margin-top: 10px;
+        }
+
+
+        /* =================================
+           NAVIGATION
+        ================================= */
+
+        nav {
+            display: flex;
+
+            justify-content: center;
+
+            flex-wrap: wrap;
+
+            gap: 10px;
+
+            margin:
+                25px auto 45px;
+        }
+
+
+        nav button {
+            border:
+                1px solid
+                rgba(255, 79, 129, .45);
+
+            background:
+                linear-gradient(
+                    135deg,
+                    rgba(255,255,255,.07),
+                    rgba(255,255,255,.025)
+                );
+
+            color: #ffe1ec;
+
+            padding:
+                10px 18px;
+
+            border-radius: 18px;
+
+            cursor: pointer;
+
+            font-family: inherit;
+
+            font-size: 16px;
+
+            transition: .3s;
+
+            backdrop-filter:
+                blur(10px);
+        }
+
+
+        nav button:hover,
+        nav button.active {
+
+            background:
+                var(--pink);
+
+            color: white;
+
+            box-shadow:
+                0 0 20px
+                rgba(255,79,129,.35);
+
+            transform:
+                translateY(-2px);
+        }
+
+
+        /* =================================
+           PAGE SYSTEM
+        ================================= */
+
+        .page {
+            display: none;
+
+            animation:
+                pageIn .5s ease;
+        }
+
+
+        .page.active {
+            display: block;
+        }
+
+
+        @keyframes pageIn {
+
+            from {
+                opacity: 0;
+
+                transform:
+                    translateY(15px);
+            }
+
+            to {
+                opacity: 1;
+
+                transform:
+                    translateY(0);
+            }
+        }
+
+
+        /* =================================
+           GLASS CARDS
+        ================================= */
+
+        .card {
+            background:
+                linear-gradient(
+                    145deg,
+                    rgba(255,255,255,.07),
+                    rgba(255,255,255,.025)
+                );
+
+            border:
+                1px solid
+                rgba(255,105,155,.25);
+
+            border-radius: 32px;
+
+            padding: 30px;
+
+            margin-bottom: 25px;
+
+            box-shadow:
+                0 22px 70px
+                rgba(255,36,106,.10),
+
+                inset 0 1px 0
+                rgba(255,255,255,.08);
+
+            backdrop-filter:
+                blur(12px);
+        }
+
+
+        /* =================================
+           SECTION TITLES
+        ================================= */
+
+        .section-title {
+            color:
+                var(--light-pink);
+
+            font-family:
+                "Noto Nastaliq Urdu",
+                serif;
+
+            font-size: 32px;
+
+            margin-bottom: 18px;
+
+            text-align: center;
+        }
+
+
+        .section-title::before {
+            content: "♡  ";
+
+            color: #ff5d92;
+        }
+
+
+        .section-title::after {
+            content: "  ♡";
+
+            color: #ff5d92;
+        }
+
+
+        .gold-line {
+            width: 100px;
+
+            height: 2px;
+
+            margin:
+                10px auto 25px;
+
+            background:
+                linear-gradient(
+                    90deg,
+                    transparent,
+                    var(--pink),
+                    transparent
+                );
+        }
+
+
+        /* =================================
+           POETRY
+        ================================= */
+
+        .poetry-grid {
+            display: grid;
+
+            grid-template-columns:
+                repeat(
+                    auto-fit,
+                    minmax(240px, 1fr)
+                );
+
+            gap: 18px;
+        }
+
+
+        .poetry {
+            padding: 22px;
+
+            min-height: 160px;
+
+            border-radius: 26px;
+
+            background:
+                rgba(0,0,0,.25);
+
+            border:
+                1px solid
+                rgba(255,79,129,.20);
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            text-align: center;
+
+            color: #ffe6ef;
+
+            line-height: 2;
+
+            font-size: 19px;
+
+            transition: .3s;
+
+            position: relative;
+
+            overflow: hidden;
+        }
+
+
+        .poetry::after {
+            content: "♡";
+
+            position: absolute;
+
+            top: 7px;
+            left: 12px;
+
+            font-size: 24px;
+
+            color:
+                rgba(255,105,155,.28);
+        }
+
+
+        .poetry:hover {
+            transform:
+                translateY(-5px);
+
+            border-color:
+                rgba(255,79,129,.6);
+
+            box-shadow:
+                0 10px 30px
+                rgba(255,79,129,.16);
+        }
+
+
+        /* =================================
+           HOME
+        ================================= */
+
+        .hero-message {
+            text-align: center;
+
+            padding: 35px 15px;
+        }
+
+
+        .hero-message h2 {
+            color:
+                var(--light-pink);
+
+            font-size: 34px;
+
+            margin-bottom: 15px;
+        }
+
+
+        .hero-message p {
+            color: #f1c7d8;
+
+            line-height: 2.2;
+
+            font-size: 20px;
+        }
+
+
+        /* =================================
+           PROPOSAL
+        ================================= */
+
+        .proposal-card {
+            text-align: center;
+
+            min-height: 430px;
+
+            display: flex;
+
+            flex-direction: column;
+
+            justify-content: center;
+
+            align-items: center;
+
+            position: relative;
+
+            overflow: hidden;
+        }
+
+
+        .proposal-ring {
+            font-size: 65px;
+
+            margin-bottom: 10px;
+
+            filter:
+                drop-shadow(
+                    0 0 20px
+                    rgba(255,105,155,.35)
+                );
+        }
+
+
+        .proposal-question {
+            font-family:
+                "Noto Nastaliq Urdu",
+                serif;
+
+            font-size:
+                clamp(27px, 5vw, 42px);
+
+            color:
+                #ffd5e3;
+
+            line-height: 1.9;
+
+            margin-bottom: 35px;
+        }
+
+
+        .proposal-buttons {
+            display: flex;
+
+            justify-content: center;
+
+            gap: 18px;
+
+            flex-wrap: wrap;
+
+            position: relative;
+
+            min-height: 70px;
+
+            width: 100%;
+        }
+
+
+        .love-btn {
+            border: none;
+
+            padding:
+                13px 30px;
+
+            border-radius: 40px;
+
+            font-family: inherit;
+
+            font-size: 19px;
+
+            cursor: pointer;
+
+            transition: .25s;
+
+            box-shadow:
+                0 10px 30px
+                rgba(0,0,0,.3);
+        }
+
+
+        .yes-btn {
+            background:
+                linear-gradient(
+                    135deg,
+                    #ff9fbd,
+                    #ff3d6e
+                );
+
+            color: white;
+        }
+
+
+        .no-btn {
+            background:
+                #371018;
+
+            color:
+                #ffd7dc;
+
+            border:
+                1px solid
+                rgba(255,255,255,.15);
+
+            position: relative;
+        }
+
+
+        .love-btn:hover {
+            transform:
+                scale(1.05);
+        }
+
+
+        /* =================================
+           YES RESULT
+        ================================= */
+
+        .yes-result {
+            display: none;
+
+            text-align: center;
+        }
+
+
+        .yes-result.show {
+            display: block;
+
+            animation:
+                pageIn .7s ease;
+        }
+
+
+        .yes-result h2 {
+            font-size: 42px;
+
+            color:
+                var(--light-pink);
+
+            margin-bottom: 15px;
+        }
+
+
+        .yes-result p {
+            font-size: 21px;
+
+            line-height: 2.2;
+
+            color:
+                #ffe2ec;
+        }
+
+
+        /* =================================
+           LOVE MACHINE
+        ================================= */
+
+        .love-machine {
+            text-align: center;
+        }
+
+
+        .love-message {
+            min-height: 90px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            color:
+                #ffdbe8;
+
+            font-size: 25px;
+
+            line-height: 2;
+
+            margin-bottom: 20px;
+        }
+
+
+        .kiss-button {
+            background:
+                linear-gradient(
+                    135deg,
+                    #ff3d6e,
+                    #a51f50
+                );
+
+            color: white;
+
+            border:
+                1px solid
+                rgba(255,255,255,.2);
+
+            padding:
+                14px 30px;
+
+            border-radius: 40px;
+
+            font-family: inherit;
+
+            font-size: 20px;
+
+            cursor: pointer;
+
+            box-shadow:
+                0 0 25px
+                rgba(255,61,110,.30);
+
+            transition: .3s;
+        }
+
+
+        .kiss-button:hover {
+            transform:
+                scale(1.06);
+
+            box-shadow:
+                0 0 35px
+                rgba(255,61,110,.55);
+        }
+
+
+        .kiss-counter {
+            margin-top: 15px;
+
+            color:
+                #e7b6c8;
+
+            font-size: 18px;
+        }
+
+
+        /* =================================
+           FLOATING LOVE
+        ================================= */
+
+        .floating-love {
+            position: fixed;
+
+            pointer-events: none;
+
+            z-index: 9999;
+
+            font-size: 25px;
+
+            animation:
+                floatLove 2.2s ease forwards;
+        }
+
+
+        @keyframes floatLove {
+
+            0% {
+                transform:
+                    translate(0,0)
+                    scale(.7);
+
+                opacity: 1;
+            }
+
+            100% {
+                transform:
+                    translate(
+                        var(--x),
+                        var(--y)
+                    )
+                    rotate(25deg)
+                    scale(1.4);
+
+                opacity: 0;
+            }
+        }
+
+
+        /* =================================
+           LOVE LETTER
+        ================================= */
+
+        .letter {
+            background:
+                linear-gradient(
+                    145deg,
+                    rgba(125,18,61,.30),
+                    rgba(20,3,13,.55)
+                );
+
+            border:
+                1px solid
+                rgba(255,79,129,.30);
+
+            padding: 30px;
+
+            border-radius: 20px;
+
+            line-height: 2.5;
+
+            font-size: 20px;
+
+            color:
+                #ffe5ef;
+        }
+
+
+        .signature {
+            text-align: left;
+
+            color:
+                var(--light-pink);
+
+            margin-top: 25px;
+
+            font-size: 24px;
+        }
+
+
+        /* =================================
+           MEMORIES
+        ================================= */
+
+        .memory-grid {
+            display: grid;
+
+            grid-template-columns:
+                repeat(
+                    auto-fit,
+                    minmax(220px, 1fr)
+                );
+
+            gap: 18px;
+        }
+
+
+        .memory {
+            min-height: 150px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            text-align: center;
+
+            padding: 20px;
+
+            border-radius: 20px;
+
+            background:
+                linear-gradient(
+                    145deg,
+                    rgba(255,61,110,.20),
+                    rgba(0,0,0,.30)
+                );
+
+            border:
+                1px solid
+                rgba(255,79,129,.20);
+
+            color:
+                #ffe1eb;
+
+            font-size: 19px;
+
+            line-height: 2;
+        }
+
+
+        /* =================================
+           FIREWORK CANVAS
+        ================================= */
+
+        #fireworks {
+            position: fixed;
+
+            inset: 0;
+
+            width: 100%;
+
+            height: 100%;
+
+            pointer-events: none;
+
+            z-index: 9998;
+        }
+
+
+        /* =================================
+           FOOTER
+        ================================= */
+
+        footer {
+            text-align: center;
+
+            padding: 50px 15px;
+
+            color:
+                #b99aa8;
+
+            font-size: 15px;
+        }
+
+
+        footer strong {
+            color:
+                var(--light-pink);
+        }
+
+
+        /* =================================
+           MOBILE
+        ================================= */
+
+        @media (max-width: 600px) {
+
+            header {
+                padding-top: 45px;
+            }
+
+            .card {
+                padding: 20px;
+            }
+
+            .proposal-card {
+                min-height: 390px;
+            }
+
+            .poetry {
+                font-size: 17px;
+            }
+
+            .love-message {
+                font-size: 21px;
+            }
+
+            nav button {
+                font-size: 14px;
+
+                padding:
+                    8px 13px;
+            }
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+
+    <!-- =================================
+         ANIMATED HEARTS
+    ================================= -->
+
+    <div class="heart"
+         style="left:5%; animation-delay:1s;">
+        ♡
+    </div>
+
+    <div class="heart"
+         style="left:18%; animation-delay:3s;">
+        ♥
+    </div>
+
+    <div class="heart"
+         style="left:33%; animation-delay:5s;">
+        ♡
+    </div>
+
+    <div class="heart"
+         style="left:58%; animation-delay:2s;">
+        ♥
+    </div>
+
+    <div class="heart"
+         style="left:78%; animation-delay:4s;">
+        ♡
+    </div>
+
+    <div class="heart"
+         style="left:94%; animation-delay:6s;">
+        ♥
+    </div>
+
+
+    <!-- FIREWORK CANVAS -->
+
+    <canvas id="fireworks"></canvas>
+
+
+    <div class="container">
+
+
+        <!-- =================================
+             HEADER
+        ================================= -->
+
+        <header>
+
+            <div class="crown">
+                👑
+            </div>
+
+            <h1 class="main-title">
+                ALI RAZA
+            </h1>
+
+            <p class="subtitle">
+                Zoni، میری پیاری bestie، میری خوشی ❤️
+            </p>
+
+        </header>
+
+
+        <!-- =================================
+             NAVIGATION
+        ================================= -->
+
+        <nav>
+
+            <button class="nav-btn active"
+                    onclick="showPage('home', this)">
+                ہوم 🏠
+            </button>
+
+            <button class="nav-btn"
+                    onclick="showPage('heart', this)">
+                دل ❤️
+            </button>
+
+            <button class="nav-btn"
+                    onclick="showPage('together', this)">
+                ساتھ 🫶
+            </button>
+
+            <button class="nav-btn"
+                    onclick="showPage('feelings', this)">
+                جذبات 💕
+            </button>
+
+            <button class="nav-btn"
+                    onclick="showPage('memories', this)">
+                یادیں 🌹
+            </button>
+
+            <button class="nav-btn"
+                    onclick="showPage('letter', this)">
+                میری بات 💌
+            </button>
+
+            <button class="nav-btn"
+                    onclick="showPage('sorry', this)">
+                زونی، معاف کر دو 🥺
+            </button>
+
+            <button class="nav-btn"
+                    onclick="showPage('proposal', this)">
+                دوستی کا وعدہ 🫶
+            </button>
+
+            <button class="nav-btn"
+                    onclick="showPage('love', this)">
+                دوستی کے رنگ 🫶
+            </button>
+
+        </nav>
+
+
+        <!-- =================================
+             HOME PAGE
+        ================================= -->
+
+        <section id="home"
+                 class="page active">
+
+            <div class="card hero-message">
+
+                <h2>
+                    زونی، تم میری سب سے پیاری دوست ہو ❤️
+                </h2>
+
+                <div class="gold-line"></div>
+
+                <p>
+
+                    تم میری زندگی کی وہ خاص دوست ہو
+                    جس کے ساتھ ہر لمحہ خوبصورت لگتا ہے۔
+
+                    <br><br>
+
+                    تمہاری ایک مسکراہٹ میرا موڈ فوراً اچھا کر دیتی ہے۔
+
+                    <br><br>
+
+                    تم جیسی دوست ہو تو عام سا دن بھی خاص بن جاتا ہے۔ 🫶
+
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h2 class="section-title">
+                    زونی کے لیے علی رضا کی طرف سے چند خاص الفاظ
+                </h2>
+
+                <div class="poetry-grid">
+
+                    <div class="poetry">
+                        ZONI ساتھ ہو تو ہر محفل روشن لگتی ہے،
+                        تمہاری دوستی زندگی کی خوبصورت نعمت لگتی ہے۔
+                    </div>
+
+                    <div class="poetry">
+                        میری ہر دعا میں تمہاری خوشیاں ہمیشہ شامل رہتی ہیں، زونی۔
+                    </div>
+
+                    <div class="poetry">
+                        تم جیسی دوست ملی تو لگا زندگی نے ایک قیمتی تحفہ دے دیا۔
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             HEART PAGE
+        ================================= -->
+
+        <section id="heart"
+                 class="page">
+
+            <div class="card">
+
+                <h2 class="section-title">
+                    میرے دل کی بات ❤️
+                </h2>
+
+                <div class="gold-line"></div>
+
+                <div class="poetry-grid">
+
+                    <div class="poetry">
+                        میرے دل کی ہر دھڑکن میں
+                        تمہارا نام بسا ہے۔
+                    </div>
+
+                    <div class="poetry">
+                        اگر دوستی ایک خوبصورت احساس ہے،
+                        تو میری زندگی میں وہ احساس تم ہو۔
+                    </div>
+
+                    <div class="poetry">
+                        تمہاری دوستی میری زندگی کا سب سے پیارا حصہ ہے۔
+                    </div>
+
+                    <div class="poetry">
+                        دنیا میں بہت سے لوگ ملتے ہیں،
+                        لیکن تم جیسی دوست بہت کم ملتی ہے۔
+                    </div>
+
+                    <div class="poetry">
+                        زونی، تم وہ نعمت ہو جو مجھے بہترین دوست کی صورت میں ملی۔
+                    </div>
+
+                    <div class="poetry">
+                        تمہاری ہنسی میری پسندیدہ آواز ہے،
+                        اور تمہاری خوشی میری سب سے پیاری دعا۔
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             TOGETHER PAGE
+        ================================= -->
+
+        <section id="together"
+                 class="page">
+
+            <div class="card">
+
+                <h2 class="section-title">
+                    ہمارا ساتھ 🫶
+                </h2>
+
+                <div class="poetry-grid">
+
+                    <div class="poetry">
+                        زندگی کے راستے مشکل ہوں یا آسان،
+                        دوست بن کر ہمیشہ ساتھ رہنا۔
+                    </div>
+
+                    <div class="poetry">
+                        زندگی سے بس اتنی سی خواہش ہے،
+                        ہماری دوستی ہمیشہ ایسی ہی رہے۔
+                    </div>
+
+                    <div class="poetry">
+                        وقت بدل جائے،
+                        حالات بدل جائیں،
+                        مگر ہماری دوستی کی قدر کبھی کم نہیں ہوگی۔
+                    </div>
+
+                    <div class="poetry">
+                        ہر خوشی میں دوستوں والی مستی،
+                        ہر دعا میں تمہاری خوشی،
+                        اور ہر یاد میں ہم۔
+                    </div>
+
+                    <div class="poetry">
+                        تم جیسی دوست ساتھ ہو تو
+                        ہر سفر یادگار بن جاتا ہے۔
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             FEELINGS PAGE
+        ================================= -->
+
+        <section id="feelings"
+                 class="page">
+
+            <div class="card">
+
+                <h2 class="section-title">
+                    زونی کے لیے میرے دوستی کے جذبات 💕
+                </h2>
+
+                <div class="poetry-grid">
+
+                    <div class="poetry">
+                        کبھی تمہیں دیکھ کر مسکراہٹ آتی ہے،
+                        کبھی تمہیں سوچ کر دل خوش ہو جاتا ہے۔
+                    </div>
+
+                    <div class="poetry">
+                        تمہاری فکر کرنا،
+                        تمہیں خوش دیکھنا،
+                        شاید اسی کو سچی دوستی کہتے ہیں۔
+                    </div>
+
+                    <div class="poetry">
+                        اگر دوستی کو محسوس کیا جا سکتا،
+                        تو وہ تمہاری موجودگی جیسی ہوتی۔
+                    </div>
+
+                    <div class="poetry">
+                        تم ناراض ہوتی ہو تو دوستوں والی مستی یاد آتی ہے۔
+                    </div>
+
+                    <div class="poetry">
+                        تم ہنستی ہو تو لگتا ہے پوری دنیا روشن ہو گئی۔
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             MEMORIES PAGE
+        ================================= -->
+
+        <section id="memories"
+                 class="page">
+
+            <div class="card">
+
+                <h2 class="section-title">
+                    ہماری یادیں 🌹
+                </h2>
+
+                <div class="memory-grid">
+
+                    <div class="memory">
+                        ہماری پہلی خوبصورت بات ❤️
+                    </div>
+
+                    <div class="memory">
+                        وہ لمحہ جب تم نے مجھے مسکرایا 🥰
+                    </div>
+
+                    <div class="memory">
+                        ہماری لمبی لمبی باتیں 🌙
+                    </div>
+
+                    <div class="memory">
+                        تمہاری شرارتیں 😜
+                    </div>
+
+                    <div class="memory">
+                        ہماری چھوٹی چھوٹی خوشیاں ✨
+                    </div>
+
+                    <div class="memory">
+                        وہ ہر لمحہ جس میں تم میرے ساتھ تھیں ❤️
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             LOVE LETTER
+        ================================= -->
+
+        <section id="letter"
+                 class="page">
+
+            <div class="card">
+
+                <h2 class="section-title">
+                    زونی کے نام علی رضا کا دوستی بھرا خط 💌
+                </h2>
+
+                <div class="letter">
+
+                    میری پیاری زونی،
+
+                    <br><br>
+
+                    تم صرف میری بہترین دوست نہیں ہو، بلکہ میری زندگی کے قیمتی لوگوں میں سے ایک ہو۔ تمہاری دوستی میرے لیے بہت اہمیت رکھتی ہے۔
+
+                    <br><br>
+
+                    تمہاری معصوم باتیں، ہنسی، ناراضی اور ہماری یادیں— سب میرے لیے بہت خاص ہیں۔ اپنی جیسی ہونے اور عام لمحوں کو یادگار بنانے کے لیے تمہارا شکریہ۔
+
+                    <br><br>
+
+                    میری خواہش ہے کہ ہماری دوستی ہمیشہ اعتماد، عزت اور خیال کے ساتھ مضبوط رہے۔ زندگی کتنی ہی مصروف کیوں نہ ہو جائے، میری دعائیں ہمیشہ تمہارے ساتھ رہیں گی۔
+
+                    <br><br>
+
+                    ہمیشہ خوش رہو، مسکراتی رہو، اور کبھی مت بھولنا کہ تم کتنی اچھی ہو۔ ہماری دوستی ہمیشہ قائم رہے! 🫶❤️
+
+                    <div class="signature">
+                        تمہارا بہترین دوست، علی رضا 🫶
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             PROPOSAL PAGE
+        ================================= -->
+
+        <section id="sorry"
+                 class="page">
+
+            <div class="card">
+                <h2 class="section-title">
+                    زونی، مجھے معاف کر دو 🥺❤️
+                </h2>
+                <div class="gold-line"></div>
+
+                <div class="letter">
+                    میری پیاری زونی،
+
+                    <br><br>
+
+                    اگر میری کسی بات یا حرکت سے تمہارا دل دکھا ہے تو میں دل سے معافی چاہتا ہوں۔ تم میری بہت اچھی دوست ہو اور تمہارے جذبات میرے لیے بہت اہم ہیں۔
+
+                    <br><br>
+
+                    میں اپنی غلطی کو سمجھنا چاہتا ہوں، کوئی بہانہ نہیں بنانا چاہتا۔ اگر تم بات کرنا چاہو تو میں سکون سے سنوں گا، اور اگر تمہیں وقت چاہیے تو اس کا بھی احترام کروں گا۔
+
+                    <br><br>
+
+                    ہماری دوستی میرے لیے بہت قیمتی ہے۔ امید ہے ہم بات صاف کر سکیں گے، لیکن تم پر معاف کرنے کا کوئی دباؤ نہیں ہے۔
+
+                    <div class="signature">
+                        تمہارا دوست،<br>
+                        ALI RAZA 🫶
+                    </div>
+                </div>
+
+                <div style="text-align:center; margin-top:25px;">
+                    <button class="kiss-button" onclick="showSorryMessage()">
+                        زونی، جب دل چاہے میری بات سن لینا 💌
+                    </button>
+                    <p id="sorryReply" style="display:none; margin-top:20px; color:#ffd6e5; font-size:20px; line-height:2;">
+                        شکریہ زونی۔ تمہاری دوستی اور جذبات، دونوں میرے لیے بہت اہم ہیں۔ 🫶
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="proposal"
+                 class="page">
+
+            <div class="card proposal-card"
+                 id="proposalCard">
+
+                <div id="proposalContent">
+
+                    <div class="proposal-ring">
+                        💍
+                    </div>
+
+                    <div class="proposal-question">
+
+                        ZONI،
+                        <br>
+
+                        کیا تم ہمیشہ میری bestie رہو گی؟ 🫶
+
+                    </div>
+
+                    <div class="proposal-buttons"
+                         id="proposalButtons">
+
+                        <button class="love-btn yes-btn"
+                                onclick="acceptProposal()">
+
+                            ہاں! دوستی ہمیشہ کے لیے! 🫶
+
+                        </button>
+
+                        <button class="love-btn no-btn"
+                                id="noButton"
+                                onclick="escapeNoButton()">
+
+                            نہیں 😜
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- YES RESULT -->
+
+                <div class="yes-result"
+                     id="yesResult">
+
+                    <h2>
+                        ہاں! دوستی ہمیشہ کے لیے! 🫶🥰
+                    </h2>
+
+                    <p>
+
+                        واہ! ہماری دوستی ہمیشہ قائم رہے! 🫶
+
+                        <br><br>
+
+                        زونی، تم میری بہت خاص دوست ہو۔ ہماری دوستی ہمیشہ سلامت رہے۔
+
+                        <br><br>
+
+                        تم آج بھی میری دوست ہو،
+                        کل بھی رہو گی،
+                        اور میری نیک تمنائیں ہمیشہ تمہارے ساتھ ہیں۔ ❤️
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             LOVE PAGE
+        ================================= -->
+
+        <section id="love"
+                 class="page">
+
+            <div class="card love-machine">
+
+                <h2 class="section-title">
+                    زونی کے لیے دوستی کا پیغام 🫶
+                </h2>
+
+                <div class="gold-line"></div>
+
+                <div class="love-message"
+                     id="loveMessage">
+
+                    زونی، تم میری زندگی کی سب سے پیاری دوستی کی کہانی ہو۔ 🫶
+
+                </div>
+
+                <button class="kiss-button"
+                        onclick="sendLove()">
+
+                    زونی کے لیے دوستی بھرا پیغام بھیجو 🫶
+
+                </button>
+
+                <div class="kiss-counter"
+                     id="bestieCounter">
+
+                    دوستانہ گلے: 0 🫶
+
+                </div>
+
+            </div>
+
+
+            <div class="card">
+
+                <h2 class="section-title">
+                    زونی کے لیے علی رضا کی طرف سے دوستی کے چند اور خوبصورت الفاظ 🫶
+                </h2>
+
+                <div class="poetry-grid">
+
+                    <div class="poetry">
+                        تم میری زندگی کی وہ خاص دوست ہو
+                        جس کی دوستی کی قدر میں ہمیشہ کروں گا۔
+                    </div>
+
+                    <div class="poetry">
+                        میری ہر دعا کا سب سے خوبصورت حصہ
+                        تمہاری خوشی ہے۔
+                    </div>
+
+                    <div class="poetry">
+                        دنیا کے ہجوم میں بھی
+                        تم جیسی دوست ملنا خوش قسمتی کی بات ہے۔
+                    </div>
+
+                    <div class="poetry">
+                        تمہاری ایک مسکراہٹ
+                        میرا پورا دن خوبصورت بنا سکتی ہے۔ ❤️
+                    </div>
+
+                    <div class="poetry">
+                        ہماری دوستی کو دکھاوے کی ضرورت نہیں،
+                        سچی دوستی دل سے محسوس ہوتی ہے۔
+                    </div>
+
+                    <div class="poetry">
+                        ALI RAZA،
+                        تم ہو تو دل کو یقین ہے
+                        کہ سچی دوستی واقعی بہت خوبصورت ہوتی ہے۔
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             FOOTER
+        ================================= -->
+
+        <footer>
+
+            یہ ویب سائٹ خاص طور پر
+            <strong>زونی</strong>
+            کے لیے، علی رضا کی طرف سے 🫶
+
+            <br><br>
+
+            میری پیاری دوست،
+            میری دعا،
+            میری زونی۔ 👑
+
+        </footer>
+
+    </div>
+
+
+    <script>
+
+
+        function showSorryMessage() {
+            const reply = document.getElementById("sorryReply");
+            reply.style.display = "block";
+            reply.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        }
+
+        /* =================================
+           PAGE SWITCHING
+        ================================= */
+
+        function showPage(
+            pageId,
+            clickedButton
+        ) {
+
+            const pages =
+                document.querySelectorAll(
+                    ".page"
+                );
+
+            pages.forEach(
+                function(page) {
+
+                    page.classList.remove(
+                        "active"
+                    );
+
+                }
+            );
+
+
+            const selectedPage =
+                document.getElementById(
+                    pageId
+                );
+
+            selectedPage.classList.add(
+                "active"
+            );
+
+
+            const buttons =
+                document.querySelectorAll(
+                    ".nav-btn"
+                );
+
+            buttons.forEach(
+                function(button) {
+
+                    button.classList.remove(
+                        "active"
+                    );
+
+                }
+            );
+
+
+            clickedButton.classList.add(
+                "active"
+            );
+
+
+            window.scrollTo({
+
+                top: 0,
+
+                behavior: "smooth"
+
+            });
+
+        }
+
+
+
+        /* =================================
+           NO BUTTON ESCAPE
+        ================================= */
+
+        function escapeNoButton() {
+
+            const button =
+                document.getElementById(
+                    "noButton"
+                );
+
+            const container =
+                document.getElementById(
+                    "proposalButtons"
+                );
+
+
+            const maxX =
+                Math.max(
+                    0,
+                    container.clientWidth -
+                    button.offsetWidth
+                );
+
+
+            const maxY = 80;
+
+
+            const randomX =
+                Math.random() *
+                maxX -
+                (maxX / 2);
+
+
+            const randomY =
+                Math.random() *
+                maxY -
+                40;
+
+
+            button.style.transform =
+                `translate(
+                    ${randomX}px,
+                    ${randomY}px
+                )`;
+
+
+            const messages = [
+
+                "علی رضا، دوست بن کر ہمیشہ ساتھ رہنا 😜",
+
+                "علی رضا، دوبارہ سوچو ❤️",
+
+                "یہ بٹن بھی ALI RAZA سے ڈر گیا 😂",
+
+                "علی رضا، دوست بن کر ہمیشہ ساتھ رہنا 🥰",
+
+                "دوستی میں ناراضی تو چلتی ہے، مگر دوری نہیں 😜"
+
+            ];
+
+
+            const randomMessage =
+                messages[
+                    Math.floor(
+                        Math.random() *
+                        messages.length
+                    )
+                ];
+
+
+            button.textContent =
+                randomMessage;
+
+        }
+
+
+
+        /* =================================
+           ACCEPT PROPOSAL
+        ================================= */
+
+        function acceptProposal() {
+
+            document.getElementById(
+                "proposalContent"
+            ).style.display = "none";
+
+
+            document.getElementById(
+                "yesResult"
+            ).classList.add("show");
+
+
+            fireGrandFireworks();
+
+
+            for (
+                let i = 0;
+                i < 25;
+                i++
+            ) {
+
+                setTimeout(
+                    createFloatingLove,
+                    i * 70
+                );
+
+            }
+
+        }
+
+
+
+        /* =================================
+           LOVE BUTTON
+        ================================= */
+
+        let bestieCount = 0;
+
+
+        function sendLove() {
+
+            bestieCount++;
+
+
+            document.getElementById(
+                "bestieCounter"
+            ).textContent =
+                `دوستانہ گلے: ${bestieCount} 🫶`;
+
+
+            for (
+                let i = 0;
+                i < 12;
+                i++
+            ) {
+
+                setTimeout(
+                    createFloatingLove,
+                    i * 80
+                );
+
+            }
+
+        }
+
+
+
+        /* =================================
+           FLOATING LOVE PARTICLES
+        ================================= */
+
+        function createFloatingLove() {
+
+            const symbols = [
+
+                "❤️",
+                "🫶",
+                "💖",
+                "😘",
+                "✨",
+                "🌹",
+                "💕"
+
+            ];
+
+
+            const particle =
+                document.createElement(
+                    "div"
+                );
+
+
+            particle.className =
+                "floating-love";
+
+
+            particle.textContent =
+                symbols[
+                    Math.floor(
+                        Math.random() *
+                        symbols.length
+                    )
+                ];
+
+
+            particle.style.left =
+                Math.random() *
+                100 +
+                "vw";
+
+
+            particle.style.top =
+                Math.random() *
+                70 +
+                20 +
+                "vh";
+
+
+            particle.style.setProperty(
+                "--x",
+                (
+                    Math.random() *
+                    200 -
+                    100
+                ) +
+                "px"
+            );
+
+
+            particle.style.setProperty(
+                "--y",
+                (
+                    -150 -
+                    Math.random() *
+                    250
+                ) +
+                "px"
+            );
+
+
+            document.body.appendChild(
+                particle
+            );
+
+
+            setTimeout(
+                function() {
+
+                    particle.remove();
+
+                },
+                2300
+            );
+
+        }
+
+
+
+        /* =================================
+           TYPEWRITER LOVE MESSAGES
+        ================================= */
+
+        const loveMessages = [
+
+            "زونی، تم میری زندگی کی سب سے پیاری دوستی کی کہانی ہو۔ 🫶",
+
+            "تمہاری مسکراہٹ میرے دن کی سب سے پیاری روشنی ہے۔ ✨",
+
+            "تم ساتھ ہو تو دل کو کسی اور خوشی کی ضرورت نہیں۔ 🥰",
+
+            "میری ہر دعا میں زونی کی خوشی شامل ہے۔ ❤️"
+
+        ];
+
+
+        let messageIndex = 0;
+
+
+        function changeLoveMessage() {
+
+            const element =
+                document.getElementById(
+                    "loveMessage"
+                );
+
+
+            messageIndex =
+                (
+                    messageIndex + 1
+                ) %
+                loveMessages.length;
+
+
+            const message =
+                loveMessages[
+                    messageIndex
+                ];
+
+
+            element.style.opacity = "0";
+
+
+            setTimeout(
+                function() {
+
+                    element.textContent =
+                        message;
+
+                    element.style.opacity =
+                        "1";
+
+                },
+                300
+            );
+
+        }
+
+
+        setInterval(
+            changeLoveMessage,
+            4000
+        );
+
+
+
+        /* =================================
+           FIREWORKS
+        ================================= */
+
+        const canvas =
+            document.getElementById(
+                "fireworks"
+            );
+
+
+        const ctx =
+            canvas.getContext("2d");
+
+
+        function resizeCanvas() {
+
+            canvas.width =
+                window.innerWidth;
+
+            canvas.height =
+                window.innerHeight;
+
+        }
+
+
+        resizeCanvas();
+
+
+        window.addEventListener(
+            "resize",
+            resizeCanvas
+        );
+
+
+        let particles = [];
+
+
+        function createFirework(
+            x,
+            y
+        ) {
+
+            const particleCount = 70;
+
+
+            for (
+                let i = 0;
+                i < particleCount;
+                i++
+            ) {
+
+                const angle =
+                    Math.random() *
+                    Math.PI *
+                    2;
+
+
+                const speed =
+                    Math.random() *
+                    7 +
+                    2;
+
+
+                particles.push({
+
+                    x: x,
+
+                    y: y,
+
+                    vx:
+                        Math.cos(angle) *
+                        speed,
+
+                    vy:
+                        Math.sin(angle) *
+                        speed,
+
+                    life: 100,
+
+                    size:
+                        Math.random() *
+                        3 +
+                        1
+
+                });
+
+            }
+
+        }
+
+
+
+        function animateFireworks() {
+
+            ctx.clearRect(
+                0,
+                0,
+                canvas.width,
+                canvas.height
+            );
+
+
+            particles.forEach(
+                function(particle) {
+
+                    particle.x +=
+                        particle.vx;
+
+                    particle.y +=
+                        particle.vy;
+
+                    particle.vy +=
+                        0.05;
+
+                    particle.life -=
+                        1.2;
+
+
+                    ctx.beginPath();
+
+
+                    ctx.arc(
+                        particle.x,
+                        particle.y,
+                        particle.size,
+                        0,
+                        Math.PI * 2
+                    );
+
+
+                    ctx.fillStyle =
+                        `hsl(
+                            ${Math.random() * 360},
+                            90%,
+                            65%
+                        )`;
+
+
+                    ctx.fill();
+
+                }
+            );
+
+
+            particles =
+                particles.filter(
+                    function(particle) {
+
+                        return particle.life > 0;
+
+                    }
+                );
+
+
+            if (
+                particles.length > 0
+            ) {
+
+                requestAnimationFrame(
+                    animateFireworks
+                );
+
+            } else {
+
+                ctx.clearRect(
+                    0,
+                    0,
+                    canvas.width,
+                    canvas.height
+                );
+
+            }
+
+        }
+
+
+
+        function fireGrandFireworks() {
+
+            const positions = [
+
+                {
+                    x:
+                        canvas.width * .25,
+
+                    y:
+                        canvas.height * .35
+                },
+
+                {
+                    x:
+                        canvas.width * .5,
+
+                    y:
+                        canvas.height * .25
+                },
+
+                {
+                    x:
+                        canvas.width * .75,
+
+                    y:
+                        canvas.height * .35
+                }
+
+            ];
+
+
+            positions.forEach(
+                function(
+                    position,
+                    index
+                ) {
+
+                    setTimeout(
+                        function() {
+
+                            createFirework(
+                                position.x,
+                                position.y
+                            );
+
+                            animateFireworks();
+
+                        },
+                        index * 400
+                    );
+
+                }
+            );
+
+        }
+
+    </script>
+
+</body>
+
+</html>
